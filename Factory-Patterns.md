@@ -13,7 +13,7 @@ In this pattern the onus of object creation is delegated to subclasses. The supe
 This is very useful when the client is working solely with the superclass abstraction. This way the client does not have to worry about concrete implementations.
 
 ### Abstract Factory Pattern
-This pattern is used to construct a family of related objects. This pattern ensures that wrong combination of objects is not used. For example, taking the above bank example, let's say opening the account requires **Address** and **SSN** objects. However Canadian and US accounts have different implementations of these two objects and for Canadian account a Canadian address and a Canadian SIN must be used whereas for a US account a US address and US SSN must be used. An account that has a US address but a Canadian is an invalid combination and should not be allowed. This can be enforced by using abstract factory pattern. Do the following -
+This pattern is used to construct a family of related objects. This pattern ensures that wrong combination of objects is not used. For example, taking the above bank example, let's say opening the account requires **Address** and **SSN** objects. However Canadian and US accounts have different implementations of these two objects and for Canadian account a Canadian address and a Canadian SIN must be used whereas for a US account a US address and US SSN must be used. An account that has a US address but a Canadian SIN is an invalid combination and should not be allowed. This can be enforced by using abstract factory pattern. Do the following -
 
 1. Create an interface **AccountDetailsFactory**. This is our abstract factory. It has two methods **createAddress()** and **createSSN**.
 
