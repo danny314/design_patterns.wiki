@@ -18,3 +18,8 @@ This pattern is used to construct a family of related objects. This pattern ensu
 1. Create an interface **AccountDetailsFactory**. This is our abstract factory. It has two methods **createAddress()** and **createSSN**.
 
 2. Now create two classes that implement this interface **USAccountDetailsFactory** and **CanadianAccountDetailsFactory**. These concrete factories will instantiate the correct class for address and SSN based on whether it is a US or Canadian account.
+
+3. While constructing a new account in **CanadianNewAccountHandler** and **USNewAccountHandler** pass in the factories constructed in step 2. When the accounts are being constructed the handler will use the details factory to instantiate the right type of address and SSN.
+
+###Differences between Factory method and Abstract Factory
+Abstract factory is used to construct a family of related objects to disallow wrong combination being constructed. Factory method uses inheritance while abstract factory uses composition to achieve its goals.
