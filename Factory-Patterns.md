@@ -1,5 +1,5 @@
 ### Simple Factory Idiom 
-This is just a method in a separate class. This method is responsible for constructing different type of objects so that the client does not have to do a 'new'.
+This is not really a pattern but an idiom. Create a method in a separate class. This method is responsible for constructing different type of objects so that the client does not have to do a 'new'. This makes sure that object construction logic exists only in the factory and is not spread throughout the client code.
 
 ### Factory Method Pattern
 In this pattern the onus of object creation is delegated to subclasses. The superclass factory declares an abstract createObject method. The subclasses have the responsibility of constructing the right object. For example, if you are a bank who operates in US and Canada and you need to provide openAccount functionality based on location. You can do so using Factory Method pattern.<br/>
